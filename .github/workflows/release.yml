@@ -63,6 +63,13 @@ jobs:
             esac
           done
           test -f "release-assets/cosyoncreate-neoforge-1.21.1-${{ steps.versions.outputs.mod_version }}.jar"
+          # Official builds, same pins as the Aeronautics pack. Not shaded into this mod.
+          curl -fsSL -o "release-assets/cosycritters-0.3.3+1.21.1-neoforge.jar" \
+            "https://cdn.modrinth.com/data/61PI8Hzj/versions/QnJ9WVDV/cosycritters-0.3.3%2B1.21.1-neoforge.jar"
+          curl -fsSL -o "release-assets/create-1.21.1-6.0.10.jar" \
+            "https://cdn.modrinth.com/data/LNytGWDc/versions/UjX6dr61/create-1.21.1-6.0.10.jar"
+          test -s "release-assets/cosycritters-0.3.3+1.21.1-neoforge.jar"
+          test -s "release-assets/create-1.21.1-6.0.10.jar"
           ls -lh release-assets
 
       - name: Publish GitHub release
@@ -83,10 +90,10 @@ jobs:
           | Файл | Нужен | Откуда |
           | --- | --- | --- |
           | \`cosyoncreate-neoforge-1.21.1-${{ steps.versions.outputs.mod_version }}.jar\` | Да | этот мод |
-          | Cosy Critters & Creepy Crawlies | Чтобы частицы вообще появлялись | [GitHub](https://github.com/PigCart/cosy-critters), [Modrinth](https://modrinth.com/mod/cosy-critters). Страницы на Nexus нет |
-          | Create | Чтобы было, на что не садиться | [GitHub](https://github.com/Creators-of-Create/Create), [Modrinth](https://modrinth.com/mod/create). Страницы на Nexus нет |
+          | \`cosycritters-0.3.3+1.21.1-neoforge.jar\` | Да, иначе частиц нет | [Cosy Critters 0.3.3](https://modrinth.com/mod/cosy-critters), официальная сборка NeoForge |
+          | \`create-1.21.1-6.0.10.jar\` | Да, иначе нет механизмов | [Create 6.0.10](https://modrinth.com/mod/create), официальная сборка. Страницы на Nexus нет |
 
-          Fabric-сборки нет: Create 6 для 1.21.1 выходит только под NeoForge. \`*-sources.jar\` ставить не нужно. В игре эта сборка не проверялась.
+          Чужие jar здесь только чтобы поставить всё с одной страницы. В этот мод они не вшиты. Fabric-сборки нет: Create 6 для 1.21.1 выходит только под NeoForge. \`*-sources.jar\` ставить не нужно. В игре эта сборка не проверялась.
           EOF
-          cp -v release-assets/cosyoncreate-*.jar "${dir}/"
+          cp -v release-assets/cosyoncreate-*.jar release-assets/cosycritters-*.jar release-assets/create-*.jar "${dir}/"
           python3 .github/scripts/publish-split-releases.py release-split
