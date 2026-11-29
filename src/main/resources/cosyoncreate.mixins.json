@@ -1,0 +1,14 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "com.cosyoncreate.mod.mixin",
+  "plugin": "com.cosyoncreate.mod.mixin.MixinPlugin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "BirdOnCreateMixin",
+    "CritterSpawnMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
