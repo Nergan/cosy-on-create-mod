@@ -32,5 +32,12 @@ versionRange = "[0,)"
 ordering = "AFTER"
 side = "CLIENT"
 
+[[dependencies.cosyoncreate]]
+modId = "create"
+type = "optional"
+versionRange = "[0,)"
+ordering = "NONE"
+side = "BOTH"
+
 [[mixins]]
 config = "cosyoncreate.mixins.json"

@@ -83,8 +83,8 @@ jobs:
           | Файл | Нужен | Откуда |
           | --- | --- | --- |
           | \`cosyoncreate-neoforge-1.21.1-${{ steps.versions.outputs.mod_version }}.jar\` | Да | этот мод |
-          | Cosy Critters | Чтобы частицы вообще появлялись | [Cosy Critters](https://modrinth.com/mod/cosy-critters) |
-          | Create | Чтобы было, на что не садиться | ставится отдельно |
+          | Cosy Critters & Creepy Crawlies | Чтобы частицы вообще появлялись | [GitHub](https://github.com/PigCart/cosy-critters), [Modrinth](https://modrinth.com/mod/cosy-critters). Страницы на Nexus нет |
+          | Create | Чтобы было, на что не садиться | [GitHub](https://github.com/Creators-of-Create/Create), [Modrinth](https://modrinth.com/mod/create). Страницы на Nexus нет |
 
           Fabric-сборки нет: Create 6 для 1.21.1 выходит только под NeoForge. \`*-sources.jar\` ставить не нужно. В игре эта сборка не проверялась.
           EOF

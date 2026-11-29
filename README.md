@@ -11,7 +11,7 @@
 Нужны:
 
 - NeoForge **21.1.228** или новее. Сборка Aeronautics стоит на этой версии. Каталожный пин мастерской 21.1.209 для этого мода мал.
-- Cosy Critters, если частицы вообще должны появляться. Без него миксины не применяются и сервер не падает.
-- Create, Create Aeronautics и соседние аддоны Create — только чтобы было, на что не садиться. Самому моду они для сборки не нужны.
+- [Cosy Critters & Creepy Crawlies](https://github.com/PigCart/cosy-critters) ([Modrinth](https://modrinth.com/mod/cosy-critters)), иначе частиц нет и патчить нечего. Без него миксины не применяются и сервер не падает. Страницы этого мода на Nexus нет.
+- [Create](https://github.com/Creators-of-Create/Create) ([Modrinth](https://modrinth.com/mod/create)), иначе нет механизмов, с которых частицы надо снимать. Create Aeronautics и соседние аддоны Create попадают под ту же проверку по имени мода. Для сборки этого патча они не нужны. Страницы Create на Nexus нет.
 
 Книги в моде нет. Книги других модов уже собирает Patchouli Button Rework.
