@@ -14,7 +14,7 @@
 
 | Файл | Нужен | Откуда |
 | --- | --- | --- |
-| `cosyoncreate-neoforge-1.21.1-1.0.0.jar` | Да | этот мод |
+| `cosyoncreate-neoforge-1.21.1-1.0.1.jar` | Да | этот мод |
 | `cosycritters-0.3.3+1.21.1-neoforge.jar` | Да, иначе частиц нет | [Cosy Critters 0.3.3](https://github.com/PigCart/cosy-critters), [Modrinth](https://modrinth.com/mod/cosy-critters). Страницы на Nexus нет |
 | `create-1.21.1-6.0.10.jar` | Да, иначе нет механизмов | [Create 6.0.10](https://github.com/Creators-of-Create/Create), [Modrinth](https://modrinth.com/mod/create). Страницы на Nexus нет |
 

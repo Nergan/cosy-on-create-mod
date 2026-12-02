@@ -14,7 +14,7 @@ The [GitHub Release](https://github.com/Nergan/cosy-on-create-mod/releases/tag/m
 
 | File | Required | Where it comes from |
 | --- | --- | --- |
-| `cosyoncreate-neoforge-1.21.1-1.0.0.jar` | Yes | this mod |
+| `cosyoncreate-neoforge-1.21.1-1.0.1.jar` | Yes | this mod |
 | `cosycritters-0.3.3+1.21.1-neoforge.jar` | Yes, or there are no particles | [Cosy Critters 0.3.3](https://github.com/PigCart/cosy-critters), [Modrinth](https://modrinth.com/mod/cosy-critters). There is no Nexus page |
 | `create-1.21.1-6.0.10.jar` | Yes, or there are no machines | [Create 6.0.10](https://github.com/Creators-of-Create/Create), [Modrinth](https://modrinth.com/mod/create). There is no Nexus page |
 

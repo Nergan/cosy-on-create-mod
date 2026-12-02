@@ -18,14 +18,15 @@ public class MixinPlugin implements IMixinConfigPlugin {
         return null;
     }
 
+    /**
+     * Class.forName defines the target. BirdParticle extends Particle, so that
+     * loads Particle before Sable's mixin is prepared and the client aborts.
+     * The class file is enough to know Cosy Critters is installed.
+     */
     @Override
     public boolean shouldApplyMixin(String targetClassName, String mixinClassName) {
-        try {
-            Class.forName(targetClassName, false, MixinPlugin.class.getClassLoader());
-            return true;
-        } catch (Throwable ignored) {
-            return false;
-        }
+        String path = targetClassName.replace('.', '/') + ".class";
+        return MixinPlugin.class.getClassLoader().getResource(path) != null;
     }
 
     @Override
